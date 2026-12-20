@@ -908,6 +908,21 @@
       animation-delay: .36s
     }
 
+    .sb-rad{position:absolute;opacity:0;pointer-events:none}
+    .sb-ptabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:#0F131F;border:1px solid #22293C;border-radius:10px;padding:3px;margin-bottom:8px}
+    .sb-ptabs label{text-align:center;font-size:9.5px;font-weight:600;color:#94A3B8;padding:5px 2px;border-radius:7px;cursor:pointer;user-select:none;transition:background .18s,color .18s}
+    #pv-t1:checked~.sb-ptabs label[for="pv-t1"],#pv-t2:checked~.sb-ptabs label[for="pv-t2"],#pv-t3:checked~.sb-ptabs label[for="pv-t3"],#pv-t4:checked~.sb-ptabs label[for="pv-t4"]{background:linear-gradient(135deg,rgba(212,180,131,.24),rgba(201,70,93,.22));color:#F8FAFC;box-shadow:inset 0 0 0 1px rgba(212,180,131,.38)}
+    .sb-ppane{display:none}
+    #pv-t1:checked~.sb-ppanes .sb-pp1,#pv-t2:checked~.sb-ppanes .sb-pp2,#pv-t3:checked~.sb-ppanes .sb-pp3,#pv-t4:checked~.sb-ppanes .sb-pp4{display:block}
+    .sb-vdet{margin-top:5px}
+    .sb-vdet summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;padding:5px 8px;border-radius:8px;background:rgba(0,0,0,.3);font-size:9.8px;color:#E2E8F0}
+    .sb-vdet summary::-webkit-details-marker{display:none}
+    .sb-vtext{margin-top:4px;padding:6px 8px;border-radius:7px;background:rgba(212,180,131,.1);border-left:2px solid #D4B483;font-size:10.4px;color:#F4EFE6;font-style:italic}
+    .sb-plist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+    .sb-plist li{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:7px 9px;border-radius:9px;background:#151A28;border:1px solid #232B3E;font-size:10.5px}
+    .sb-plist b{display:block;color:#F8FAFC;font-size:10.8px}
+    .sb-plist small{display:block;color:#94A3B8;font-size:9.5px}
+
     .sb-homebar {
       width: 84px;
       height: 3.5px;
@@ -1399,20 +1414,47 @@
               <div class="sb-hc-main"><span>Cả 3 anh đang ở nhà</span><span class="sb-missed">2 cuộc gọi nhỡ</span>
               </div>
             </div>
-            <div class="sb-chat-hd">
-              <div class="sb-av">JI</div>
-              <div>
-                <div style="font-size:11.5px;font-weight:700;line-height:1.2;">KakaoTalk · Kang Jae-in</div>
-                <div style="font-size:9.8px;color:#94A3B8;margin-top:2px;"><span class="sb-ph-dot"></span>Đang hoạt động
+            <input class="sb-rad" type="radio" name="pv-ph-tab" id="pv-t1" checked>
+            <input class="sb-rad" type="radio" name="pv-ph-tab" id="pv-t2">
+            <input class="sb-rad" type="radio" name="pv-ph-tab" id="pv-t3">
+            <input class="sb-rad" type="radio" name="pv-ph-tab" id="pv-t4">
+            <div class="sb-ptabs">
+              <label for="pv-t1">KakaoTalk</label>
+              <label for="pv-t2">Cuộc gọi</label>
+              <label for="pv-t3">Khóa nhà</label>
+              <label for="pv-t4">Ghi chú</label>
+            </div>
+            <div class="sb-ppanes">
+              <div class="sb-ppane sb-pp1">
+                <div class="sb-chat-hd">
+                  <div class="sb-av">JI</div>
+                  <div>
+                    <div style="font-size:11.5px;font-weight:700;line-height:1.2;">KakaoTalk · Kang Jae-in</div>
+                    <div style="font-size:9.8px;color:#94A3B8;margin-top:2px;"><span class="sb-ph-dot"></span>Đang hoạt động</div>
+                  </div>
+                </div>
+                <div class="sb-ph-body">
+                  <div class="sb-msg in"><span class="sb-sender">Kang Jae-in</span>Về đến cổng chưa? Anh cả ngồi dưới phòng khách từ nãy rồi đấy.<details class="sb-vdet"><summary><span class="sb-bars"><i></i><i></i><i></i><i></i></span><span>Bấm nghe tin nhắn thoại · 0:08</span></summary><div class="sb-vtext">"Đừng bảo quên mang ô nhé, đứng yên ở đầu ngõ đi anh ra đón."</div></details></div>
+                  <div class="sb-typing"><span>Kang Jae-in đang nhập</span><i></i><i></i><i></i></div>
                 </div>
               </div>
-            </div>
-            <div class="sb-ph-body">
-              <div class="sb-msg in"><span class="sb-sender">Kang Jae-in</span>Về đến cổng chưa? Anh cả ngồi dưới phòng
-                khách từ nãy rồi đấy.<div class="sb-voice"><span
-                    class="sb-bars"><i></i><i></i><i></i><i></i></span><span>Tin nhắn thoại · 0:08</span></div>
+              <div class="sb-ppane sb-pp2">
+                <ul class="sb-plist">
+                  <li><div><b>Kang Do-hyun</b><small>Cuộc gọi nhỡ · 23:20</small></div><span style="color:#FDA4AF;font-weight:600;">Nhỡ 2 lần</span></li>
+                  <li><div><b>Kang Tae-oh</b><small>Gọi thoại · 21:05 (1 phút)</small></div><span style="color:#D4B483;">Đã nghe</span></li>
+                </ul>
               </div>
-              <div class="sb-typing"><span>Kang Jae-in đang nhập</span><i></i><i></i><i></i></div>
+              <div class="sb-ppane sb-pp3">
+                <ul class="sb-plist">
+                  <li><div><b>Cửa chính Tầng 1</b><small>Mở khóa [Kang Tae-oh]</small></div><span style="color:#D4B483;">23:12</span></li>
+                  <li><div><b>Hành lang Tầng 3</b><small>Cảm biến sáng (14 giây)</small></div><span style="color:#D4B483;">23:38</span></li>
+                </ul>
+              </div>
+              <div class="sb-ppane sb-pp4">
+                <ul class="sb-plist">
+                  <li><div><b>Nhắn từ Anh Hai (Tae-oh)</b><small>Canh giải rượu để sẵn trên bếp đảo, về muộn nhớ hâm nóng lên rồi hẵng ngủ nhé.</small></div></li>
+                </ul>
+              </div>
             </div>
             <div class="sb-homebar"></div>
           </div>
