@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="vi" data-theme="dark">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nhà Số 04 · Seongbuk-dong — Mái Hiên Không Khóa Cửa</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap"
+    rel="stylesheet">
   <style>
     :root {
       --bg: #0B0D14;
@@ -44,8 +47,14 @@
       --shadow: 0 14px 36px rgba(26, 29, 38, 0.08);
     }
 
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       background:
@@ -60,13 +69,25 @@
       overflow-x: hidden;
     }
 
-    a { color: inherit; text-decoration: none; }
-    button, input, select, textarea {
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
       font-family: inherit;
       font-size: inherit;
       color: inherit;
     }
-    button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 2px;
     }
@@ -87,6 +108,7 @@
       background: color-mix(in srgb, var(--bg) 84%, transparent);
       border-bottom: 1px solid var(--border);
     }
+
     .topbar-inner {
       display: flex;
       align-items: center;
@@ -94,6 +116,7 @@
       gap: 16px;
       min-height: 64px;
     }
+
     .brand {
       display: flex;
       align-items: center;
@@ -103,6 +126,7 @@
       font-size: 1.08rem;
       letter-spacing: 0.01em;
     }
+
     .brand-mark {
       width: 32px;
       height: 32px;
@@ -116,12 +140,14 @@
       font-weight: 700;
       flex-shrink: 0;
     }
+
     .nav-links {
       display: flex;
       align-items: center;
       gap: 6px;
       flex-wrap: wrap;
     }
+
     .nav-links a {
       padding: 8px 12px;
       border-radius: 8px;
@@ -130,10 +156,12 @@
       color: var(--text-muted);
       transition: background 0.18s, color 0.18s;
     }
+
     .nav-links a:hover {
       background: var(--bg-card);
       color: var(--text);
     }
+
     .theme-btn {
       min-width: 44px;
       min-height: 44px;
@@ -149,12 +177,16 @@
       font-weight: 500;
       transition: border-color 0.2s, transform 0.15s;
     }
-    .theme-btn:hover { border-color: var(--accent); }
+
+    .theme-btn:hover {
+      border-color: var(--accent);
+    }
 
     /* HERO */
     .hero {
       padding: 64px 0 44px;
     }
+
     .hero-card {
       position: relative;
       border-radius: 24px;
@@ -165,6 +197,7 @@
       box-shadow: var(--shadow);
       overflow: hidden;
     }
+
     .hero-card::after {
       content: "";
       position: absolute;
@@ -172,6 +205,7 @@
       background: radial-gradient(circle at 86% 18%, rgba(201, 70, 93, 0.14), transparent 45%);
       pointer-events: none;
     }
+
     .eyebrow {
       display: inline-flex;
       align-items: center;
@@ -187,6 +221,7 @@
       background: color-mix(in srgb, var(--accent) 10%, transparent);
       margin-bottom: 18px;
     }
+
     .hero h1 {
       font-family: "Playfair Display", Georgia, serif;
       font-size: clamp(2rem, 4.5vw, 3.2rem);
@@ -194,18 +229,21 @@
       margin: 0 0 16px;
       max-width: 22ch;
     }
+
     .hero-lead {
       font-size: 1.03rem;
       color: var(--text-muted);
       max-width: 64ch;
       margin: 0 0 24px;
     }
+
     .badge-row {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
       margin-bottom: 28px;
     }
+
     .pill {
       display: inline-flex;
       align-items: center;
@@ -218,11 +256,13 @@
       border: 1px solid var(--border);
       color: var(--text);
     }
+
     .pill.accent {
       border-color: rgba(201, 70, 93, 0.4);
       background: var(--crimson-soft);
       color: var(--text);
     }
+
     .cta-row {
       display: flex;
       flex-wrap: wrap;
@@ -230,6 +270,7 @@
       position: relative;
       z-index: 2;
     }
+
     .btn {
       min-height: 44px;
       padding: 10px 20px;
@@ -246,13 +287,22 @@
       cursor: pointer;
       transition: transform 0.15s, border-color 0.2s, background 0.2s;
     }
-    .btn:hover { transform: translateY(-1px); border-color: var(--accent); }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+    }
+
     .btn.primary {
       background: linear-gradient(135deg, var(--accent), #B89056);
       color: #0B0D14;
       border-color: transparent;
     }
-    .btn.primary:hover { filter: brightness(1.06); }
+
+    .btn.primary:hover {
+      filter: brightness(1.06);
+    }
+
     .btn.crimson {
       background: linear-gradient(135deg, var(--crimson), #9E2C42);
       color: #FFF7F8;
@@ -263,9 +313,11 @@
     section {
       padding: 44px 0;
     }
+
     .section-head {
       margin-bottom: 24px;
     }
+
     .section-kicker {
       font-family: "JetBrains Mono", monospace;
       font-size: 0.74rem;
@@ -275,11 +327,13 @@
       margin-bottom: 6px;
       display: block;
     }
+
     .section-head h2 {
       font-family: "Playfair Display", Georgia, serif;
       font-size: clamp(1.55rem, 3vw, 2.15rem);
       margin: 0 0 8px;
     }
+
     .section-head p {
       margin: 0;
       color: var(--text-muted);
@@ -293,6 +347,7 @@
       gap: 8px;
       margin-bottom: 18px;
     }
+
     .tab-btn {
       min-height: 44px;
       padding: 8px 16px;
@@ -305,11 +360,13 @@
       cursor: pointer;
       transition: all 0.18s;
     }
+
     .tab-btn.active {
       background: color-mix(in srgb, var(--accent) 16%, var(--bg-card));
       border-color: var(--accent);
       color: var(--text);
     }
+
     .panel {
       background: var(--bg-elev);
       border: 1px solid var(--border);
@@ -317,12 +374,14 @@
       padding: clamp(20px, 3.2vw, 28px);
       box-shadow: var(--shadow);
     }
+
     .space-grid {
       display: grid;
       grid-template-columns: 1.3fr 0.9fr;
       gap: 22px;
       align-items: start;
     }
+
     .meta-box {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -330,6 +389,7 @@
       padding: 16px;
       font-size: 0.9rem;
     }
+
     .meta-box dt {
       font-family: "JetBrains Mono", monospace;
       font-size: 0.72rem;
@@ -338,8 +398,15 @@
       color: var(--accent);
       margin-top: 10px;
     }
-    .meta-box dt:first-child { margin-top: 0; }
-    .meta-box dd { margin: 4px 0 0; color: var(--text-muted); }
+
+    .meta-box dt:first-child {
+      margin-top: 0;
+    }
+
+    .meta-box dd {
+      margin: 4px 0 0;
+      color: var(--text-muted);
+    }
 
     /* BROTHERS DOSSIER */
     .brother-grid {
@@ -347,6 +414,7 @@
       grid-template-columns: 1fr 1.15fr;
       gap: 24px;
     }
+
     .brother-quote {
       margin: 16px 0 0;
       padding: 14px 18px;
@@ -357,6 +425,7 @@
       font-style: italic;
       font-size: 1.02rem;
     }
+
     .trait-list {
       list-style: none;
       padding: 0;
@@ -364,6 +433,7 @@
       display: grid;
       gap: 10px;
     }
+
     .trait-list li {
       padding: 12px 14px;
       border-radius: 10px;
@@ -371,6 +441,7 @@
       border: 1px solid var(--border);
       font-size: 0.92rem;
     }
+
     .trait-list strong {
       display: block;
       color: var(--accent);
@@ -387,33 +458,44 @@
       gap: 22px;
       align-items: start;
     }
+
     .preset-row {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 18px;
     }
+
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 14px;
     }
+
     .field {
       display: flex;
       flex-direction: column;
       gap: 6px;
     }
-    .field.full { grid-column: 1 / -1; }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
     .field label {
       font-size: 0.84rem;
       font-weight: 600;
       color: var(--text);
     }
+
     .field small {
       font-size: 0.78rem;
       color: var(--text-muted);
     }
-    .field input, .field textarea, .field select {
+
+    .field input,
+    .field textarea,
+    .field select {
       width: 100%;
       padding: 11px 13px;
       border-radius: 10px;
@@ -423,7 +505,12 @@
       font-size: 0.92rem;
       line-height: 1.5;
     }
-    .field textarea { resize: vertical; min-height: 76px; }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 76px;
+    }
+
     .xml-box {
       background: var(--bg-code);
       color: #E7ECF5;
@@ -446,6 +533,7 @@
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 18px;
     }
+
     .preview-card {
       background: var(--bg-elev);
       border: 1px solid var(--border);
@@ -456,15 +544,18 @@
       justify-content: space-between;
       gap: 14px;
     }
+
     .preview-card h3 {
       margin: 0 0 4px;
       font-size: 1.02rem;
     }
+
     .preview-card p {
       margin: 0;
       font-size: 0.86rem;
       color: var(--text-muted);
     }
+
     .cmd-chip {
       display: inline-block;
       font-family: "JetBrains Mono", monospace;
@@ -477,44 +568,503 @@
     }
 
     /* LIVE WIDGETS (Matching Chat Commands) */
-    @keyframes sbMsgPop{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
-    @keyframes sbDotBounce{0%,80%,100%{transform:translateY(0);opacity:.4}40%{transform:translateY(-4px);opacity:1}}
-    @keyframes sbLivePulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.85)}}
-    @keyframes sbRecBlink{0%,100%{opacity:1}50%{opacity:.2}}
-    @keyframes sbScan{0%{transform:translateY(-100%)}100%{transform:translateY(260%)}}
-    @keyframes sbEcg{0%{stroke-dashoffset:320}100%{stroke-dashoffset:0}}
-    @keyframes sbBeat{0%,100%{transform:scale(1)}18%{transform:scale(1.16)}36%{transform:scale(1)}}
+    @keyframes sbSweep {
+      0% {
+        transform: translateX(-140%) skewX(-18deg)
+      }
 
-    .sb-phone{font-family:'Be Vietnam Pro',sans-serif;background:#0D1017;border:1px solid #262C3D;border-radius:16px;overflow:hidden;color:#F1F5F9}
-    .sb-ph-bar{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#131722;border-bottom:1px solid #222838;font-size:11px;color:#94A3B8}
-    .sb-ph-dot{width:7px;height:7px;border-radius:50%;background:#34D399;display:inline-block;margin-right:6px;animation:sbLivePulse 1.8s infinite}
-    .sb-ph-body{padding:11px;display:flex;flex-direction:column;gap:8px}
-    .sb-msg{max-width:90%;padding:8px 10px;border-radius:12px;font-size:11.8px;line-height:1.45;animation:sbMsgPop .45s ease both}
-    .sb-msg.in{align-self:flex-start;background:#1A2030;border:1px solid #2A3248;border-bottom-left-radius:4px}
-    .sb-sender{font-size:10px;font-weight:700;color:#D4B483;margin-bottom:2px;display:block}
-    .sb-typing{display:inline-flex;align-items:center;gap:4px;padding:6px 10px;background:#151A28;border-radius:10px;align-self:flex-start;font-size:10.5px;color:#94A3B8}
-    .sb-typing i{width:4px;height:4px;border-radius:50%;background:#D4B483;display:inline-block;animation:sbDotBounce 1.2s infinite}
-    .sb-typing i:nth-child(2){animation-delay:.18s}.sb-typing i:nth-child(3){animation-delay:.36s}
+      38%,
+      100% {
+        transform: translateX(260%) skewX(-18deg)
+      }
+    }
 
-    .sb-cam{position:relative;overflow:hidden;font-family:'JetBrains Mono',monospace;background:#0A0D12;border:1px solid #263140;border-radius:12px;padding:12px;color:#CBD5E1}
-    .sb-cam::after{content:"";position:absolute;left:0;right:0;top:0;height:36%;background:linear-gradient(180deg,transparent,rgba(56,189,248,.09),transparent);pointer-events:none;animation:sbScan 4.2s linear infinite}
-    .sb-cam-hd{display:flex;justify-content:space-between;font-size:10.5px;color:#94A3B8;border-bottom:1px solid #1E293B;padding-bottom:6px;margin-bottom:8px}
-    .sb-rec{color:#FB7185;font-weight:700;display:inline-flex;align-items:center;gap:5px}
-    .sb-rec b{width:6px;height:6px;border-radius:50%;background:#FB7185;display:inline-block;animation:sbRecBlink 1.1s infinite}
-    .sb-log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:11px;line-height:1.4}
-    .sb-log li{display:flex;gap:8px;border-left:2px solid #334155;padding-left:8px}
-    .sb-log .t{color:#D4B483;flex-shrink:0}
+    @keyframes sbMsgPop {
+      0% {
+        opacity: 0;
+        transform: translateY(8px)
+      }
 
-    .sb-pulse{font-family:'Be Vietnam Pro',sans-serif;background:linear-gradient(155deg,#120E16,#0B0D13);border:1px solid #352333;border-radius:12px;padding:12px;color:#F8FAFC}
-    .sb-p-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:10.5px}
-    .sb-p-tag{font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#FDA4AF;display:inline-flex;align-items:center;gap:5px}
-    .sb-p-heart{width:7px;height:7px;border-radius:50%;background:#E11D48;display:inline-block;animation:sbBeat 1.2s infinite}
-    .sb-ecg{width:100%;height:30px;display:block;margin:2px 0 8px}
-    .sb-ecg path{fill:none;stroke:#E11D48;stroke-width:2;stroke-linecap:round;stroke-dasharray:320;animation:sbEcg 2.6s linear infinite}
-    .sb-p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:10.5px}
-    .sb-p-item{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:7px;padding:6px}
-    .sb-p-item strong{display:block;color:#FDE68A;margin-bottom:2px}
-    .sb-p-item span{color:#CBD5E1;font-size:10px}
+      100% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    @keyframes sbDotBounce {
+
+      0%,
+      80%,
+      100% {
+        transform: translateY(0);
+        opacity: .35
+      }
+
+      40% {
+        transform: translateY(-4px);
+        opacity: 1
+      }
+    }
+
+    @keyframes sbLivePulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1)
+      }
+
+      50% {
+        opacity: .4;
+        transform: scale(.82)
+      }
+    }
+
+    @keyframes sbWave {
+
+      0%,
+      100% {
+        transform: scaleY(.35)
+      }
+
+      50% {
+        transform: scaleY(1)
+      }
+    }
+
+    @keyframes sbRecBlink {
+
+      0%,
+      100% {
+        opacity: 1
+      }
+
+      50% {
+        opacity: .2
+      }
+    }
+
+    @keyframes sbScan {
+      0% {
+        transform: translateY(-100%)
+      }
+
+      100% {
+        transform: translateY(260%)
+      }
+    }
+
+    @keyframes sbEcg {
+      0% {
+        stroke-dashoffset: 320
+      }
+
+      100% {
+        stroke-dashoffset: 0
+      }
+    }
+
+    @keyframes sbBeat {
+
+      0%,
+      100% {
+        transform: scale(1)
+      }
+
+      18% {
+        transform: scale(1.16)
+      }
+
+      36% {
+        transform: scale(1)
+      }
+    }
+
+    .sb-phone {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background: linear-gradient(180deg, #121623 0%, #0B0E17 60%, #080A11 100%);
+      border: 2px solid #2C3449;
+      border-radius: 28px;
+      padding: 10px 11px 11px;
+      color: #F1F5F9;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, .55), 0 0 0 1px rgba(212, 180, 131, .16)
+    }
+
+    .sb-notch {
+      width: 76px;
+      height: 15px;
+      border-radius: 999px;
+      background: #04060A;
+      margin: 0 auto 7px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 6px
+    }
+
+    .sb-notch i {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #1E293B;
+      box-shadow: inset 0 0 2px #38BDF8
+    }
+
+    .sb-sbar {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      color: #94A3B8;
+      padding: 0 4px 7px
+    }
+
+    .sb-sbar b {
+      color: #E6CB9F
+    }
+
+    .sb-homecard {
+      position: relative;
+      overflow: hidden;
+      border-radius: 11px;
+      padding: 7px 9px;
+      margin-bottom: 8px;
+      background: linear-gradient(135deg, #1C1824, #121624 65%, #1F141A);
+      border: 1px solid rgba(212, 180, 131, .28)
+    }
+
+    .sb-homecard::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 40%;
+      background: linear-gradient(90deg, transparent, rgba(230, 203, 159, .14), transparent);
+      animation: sbSweep 5.5s ease-in-out infinite;
+      pointer-events: none
+    }
+
+    .sb-hc-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.8px;
+      letter-spacing: .07em;
+      color: #D4B483;
+      margin-bottom: 3px
+    }
+
+    .sb-hc-main {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #F8FAFC
+    }
+
+    .sb-missed {
+      font-size: 9px;
+      color: #FDA4AF;
+      background: rgba(201, 70, 93, .2);
+      border: 1px solid rgba(201, 70, 93, .4);
+      padding: 1px 6px;
+      border-radius: 999px
+    }
+
+    .sb-chat-hd {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 10px;
+      background: #151A28;
+      border: 1px solid #232B3E;
+      margin-bottom: 8px
+    }
+
+    .sb-av {
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #D4B483, #9E3B4F);
+      color: #0B0D14;
+      font-weight: 700;
+      font-size: 10px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0
+    }
+
+    .sb-ph-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #34D399;
+      display: inline-block;
+      margin-right: 4px;
+      animation: sbLivePulse 1.8s infinite
+    }
+
+    .sb-ph-body {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding: 2px 0 8px
+    }
+
+    .sb-msg {
+      max-width: 90%;
+      padding: 7px 10px;
+      border-radius: 12px;
+      font-size: 11.2px;
+      line-height: 1.45;
+      animation: sbMsgPop .45s ease both
+    }
+
+    .sb-msg.in {
+      align-self: flex-start;
+      background: #1A2032;
+      border: 1px solid #2A334B;
+      border-bottom-left-radius: 4px
+    }
+
+    .sb-sender {
+      font-size: 9.8px;
+      font-weight: 700;
+      color: #D4B483;
+      margin-bottom: 2px;
+      display: block
+    }
+
+    .sb-voice {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 5px;
+      padding: 5px 8px;
+      border-radius: 8px;
+      background: rgba(0, 0, 0, .3);
+      font-size: 9.8px;
+      color: #CBD5E1
+    }
+
+    .sb-bars {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      height: 12px
+    }
+
+    .sb-bars i {
+      width: 2px;
+      height: 100%;
+      border-radius: 99px;
+      background: #D4B483;
+      display: block;
+      animation: sbWave 1.1s ease-in-out infinite
+    }
+
+    .sb-bars i:nth-child(2) {
+      animation-delay: .15s
+    }
+
+    .sb-bars i:nth-child(3) {
+      animation-delay: .3s
+    }
+
+    .sb-bars i:nth-child(4) {
+      animation-delay: .45s
+    }
+
+    .sb-typing {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 9px;
+      background: #151A28;
+      border: 1px solid #232B3E;
+      border-radius: 10px;
+      align-self: flex-start;
+      font-size: 10px;
+      color: #94A3B8
+    }
+
+    .sb-typing i {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #D4B483;
+      display: inline-block;
+      animation: sbDotBounce 1.2s infinite
+    }
+
+    .sb-typing i:nth-child(2) {
+      animation-delay: .18s
+    }
+
+    .sb-typing i:nth-child(3) {
+      animation-delay: .36s
+    }
+
+    .sb-homebar {
+      width: 84px;
+      height: 3.5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .22);
+      margin: 6px auto 0
+    }
+
+    .sb-cam {
+      position: relative;
+      overflow: hidden;
+      font-family: 'JetBrains Mono', monospace;
+      background: #0A0D12;
+      border: 1px solid #263140;
+      border-radius: 12px;
+      padding: 12px;
+      color: #CBD5E1
+    }
+
+    .sb-cam::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 36%;
+      background: linear-gradient(180deg, transparent, rgba(56, 189, 248, .09), transparent);
+      pointer-events: none;
+      animation: sbScan 4.2s linear infinite
+    }
+
+    .sb-cam-hd {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: #94A3B8;
+      border-bottom: 1px solid #1E293B;
+      padding-bottom: 6px;
+      margin-bottom: 8px
+    }
+
+    .sb-rec {
+      color: #FB7185;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px
+    }
+
+    .sb-rec b {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #FB7185;
+      display: inline-block;
+      animation: sbRecBlink 1.1s infinite
+    }
+
+    .sb-log {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 11px;
+      line-height: 1.4
+    }
+
+    .sb-log li {
+      display: flex;
+      gap: 8px;
+      border-left: 2px solid #334155;
+      padding-left: 8px
+    }
+
+    .sb-log .t {
+      color: #D4B483;
+      flex-shrink: 0
+    }
+
+    .sb-pulse {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background: linear-gradient(155deg, #120E16, #0B0D13);
+      border: 1px solid #352333;
+      border-radius: 12px;
+      padding: 12px;
+      color: #F8FAFC
+    }
+
+    .sb-p-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 10.5px
+    }
+
+    .sb-p-tag {
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #FDA4AF;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px
+    }
+
+    .sb-p-heart {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #E11D48;
+      display: inline-block;
+      animation: sbBeat 1.2s infinite
+    }
+
+    .sb-ecg {
+      width: 100%;
+      height: 30px;
+      display: block;
+      margin: 2px 0 8px
+    }
+
+    .sb-ecg path {
+      fill: none;
+      stroke: #E11D48;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-dasharray: 320;
+      animation: sbEcg 2.6s linear infinite
+    }
+
+    .sb-p-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      font-size: 10.5px
+    }
+
+    .sb-p-item {
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(255, 255, 255, .08);
+      border-radius: 7px;
+      padding: 6px
+    }
+
+    .sb-p-item strong {
+      display: block;
+      color: #FDE68A;
+      margin-bottom: 2px
+    }
+
+    .sb-p-item span {
+      color: #CBD5E1;
+      font-size: 10px
+    }
 
     /* COMMAND TABLE */
     .table-wrap {
@@ -524,17 +1074,21 @@
       background: var(--bg-elev);
       margin-top: 20px;
     }
+
     table {
       width: 100%;
       border-collapse: collapse;
       min-width: 560px;
     }
-    th, td {
+
+    th,
+    td {
       padding: 13px 16px;
       text-align: left;
       border-bottom: 1px solid var(--border);
       font-size: 0.9rem;
     }
+
     th {
       font-size: 0.78rem;
       letter-spacing: 0.08em;
@@ -542,7 +1096,11 @@
       color: var(--accent);
       background: var(--bg-card);
     }
-    tr:last-child td { border-bottom: none; }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
     code {
       font-family: "JetBrains Mono", monospace;
       font-size: 0.82rem;
@@ -558,6 +1116,7 @@
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 18px;
     }
+
     .scene-card {
       background: var(--bg-elev);
       border: 1px solid var(--border);
@@ -568,16 +1127,19 @@
       justify-content: space-between;
       gap: 14px;
     }
+
     .scene-card h3 {
       font-family: "Playfair Display", Georgia, serif;
       margin: 0 0 6px;
       font-size: 1.15rem;
     }
+
     .scene-card p {
       margin: 0;
       font-size: 0.9rem;
       color: var(--text-muted);
     }
+
     .note-quote {
       margin: 18px 0 0;
       padding: 14px 18px;
@@ -613,22 +1175,45 @@
       pointer-events: none;
       transition: opacity 0.2s, transform 0.2s;
     }
-    .toast.show { opacity: 1; transform: translateY(0); }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
 
     @media (max-width: 960px) {
-      .space-grid, .brother-grid, .builder-grid, .preview-grid, .scene-cards {
+
+      .space-grid,
+      .brother-grid,
+      .builder-grid,
+      .preview-grid,
+      .scene-cards {
         grid-template-columns: 1fr;
       }
     }
+
     @media (max-width: 640px) {
-      .form-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
     }
+
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation: none !important; transition: none !important; }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
     }
   </style>
 </head>
+
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
@@ -645,7 +1230,12 @@
         <a href="#chuyen-sinh">Chuyển Sinh</a>
       </nav>
       <button class="theme-btn" id="themeToggle" type="button" aria-label="Đổi chế độ sáng tối">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
         <span id="themeLabel">Đọc Sáng</span>
       </button>
     </div>
@@ -657,7 +1247,10 @@
         <span class="eyebrow">Seoul · Seongbuk-dong · Mái Hiên Không Khóa Cửa</span>
         <h1>Bốn con người dưới một mái nhà — và một Quy Ước Im Lặng đang rạn vỡ.</h1>
         <p class="hero-lead">
-          Giữa con dốc yên tĩnh rợp bóng ngân hạnh ở Seongbuk-dong, bạn sống chung một biệt thự cùng <strong>ba anh em ruột nhà họ Kang</strong> (3 người anh kế khác cha khác mẹ với bạn). Cả ba vốn rất hòa thuận, âm thầm bảo vệ nhau — nhưng cũng <strong>đều có tình cảm và ý muốn chiếm giữ bạn</strong>, biến những đêm mưa Seoul thành vòng xoáy <strong>tình cảm tay 4</strong> không ai chịu lùi bước.
+          Giữa con dốc yên tĩnh rợp bóng ngân hạnh ở Seongbuk-dong, bạn sống chung một biệt thự cùng <strong>ba anh em
+            ruột nhà họ Kang</strong> (3 người anh kế khác cha khác mẹ với bạn). Cả ba vốn rất hòa thuận, âm thầm bảo vệ
+          nhau — nhưng cũng <strong>đều có tình cảm và ý muốn chiếm giữ bạn</strong>, biến những đêm mưa Seoul thành
+          vòng xoáy <strong>tình cảm tay 4</strong> không ai chịu lùi bước.
         </p>
         <div class="badge-row">
           <span class="pill">Đô Thị Hàn Quốc</span>
@@ -668,7 +1261,13 @@
         </div>
         <div class="cta-row">
           <a class="btn primary" href="#ho-so">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+            </svg>
             Lập Hồ Sơ &amp; Bắt Đầu
           </a>
           <a class="btn" href="#anh-ke">Xem Hồ Sơ 3 Anh Kế</a>
@@ -681,7 +1280,8 @@
       <div class="section-head">
         <span class="section-kicker">01 · Không Gian Sống Chung</span>
         <h2>Bản Đồ Nhà Số 04 · Ngõ Hoa Mộc Lan</h2>
-        <p>Ba tầng biệt thự và một tầng áp mái nép sau tường đá cũ — nơi mọi tiếng mở khóa cửa vân tay lúc nửa đêm đều có thể nghe thấy từ tầng trên.</p>
+        <p>Ba tầng biệt thự và một tầng áp mái nép sau tường đá cũ — nơi mọi tiếng mở khóa cửa vân tay lúc nửa đêm đều
+          có thể nghe thấy từ tầng trên.</p>
       </div>
       <div class="space-tabs" id="spaceTabs" role="tablist" aria-label="Không gian Nhà Số 04"></div>
       <div class="panel" id="spacePanel"></div>
@@ -691,7 +1291,9 @@
       <div class="section-head">
         <span class="section-kicker">02 · Ba Anh Em Ruột Nhà Họ Kang (3 Anh Kế Của Bạn)</span>
         <h2>Hòa Thuận Bảo Vệ Nhau — Và Ba Kiểu Áp Chế Riêng Biệt</h2>
-        <p>Ba anh em ruột cùng cha cùng mẹ, khác cha khác mẹ (hoàn toàn không cùng huyết thống) với bạn sau khi bố của ba anh tái hôn với mẹ bạn. Họ tôn trọng nhau ngoài bàn ăn, nhưng sau cánh cửa đóng kín lại mang ba sắc thái chiếm hữu hoàn toàn khác biệt.</p>
+        <p>Ba anh em ruột cùng cha cùng mẹ, khác cha khác mẹ (hoàn toàn không cùng huyết thống) với bạn sau khi bố của
+          ba anh tái hôn với mẹ bạn. Họ tôn trọng nhau ngoài bàn ăn, nhưng sau cánh cửa đóng kín lại mang ba sắc thái
+          chiếm hữu hoàn toàn khác biệt.</p>
       </div>
       <div class="space-tabs" id="brotherTabs" role="tablist" aria-label="Chọn hồ sơ anh kế"></div>
       <div class="panel" id="brotherPanel"></div>
@@ -701,7 +1303,9 @@
       <div class="section-head">
         <span class="section-kicker">03 · Trình Lập Hồ Sơ Khởi Đầu</span>
         <h2>Lập Hồ Sơ Nhân Vật Nữ (FemPOV)</h2>
-        <p>Điền nhanh thông tin của bạn hoặc chọn 1 trong 3 gợi ý có sẵn để tạo <strong>Hồ Sơ văn bản thường</strong> gửi trực tiếp cho AI (AI sẽ tự chuẩn hóa thành bản hồ sơ lưu trữ khi bạn gửi vào phòng chat). Độ tuổi trưởng thành mặc định <strong>để mở</strong>.</p>
+        <p>Điền nhanh thông tin của bạn hoặc chọn 1 trong 3 gợi ý có sẵn để tạo <strong>Hồ Sơ văn bản thường</strong>
+          gửi trực tiếp cho AI (AI sẽ tự chuẩn hóa thành bản hồ sơ lưu trữ khi bạn gửi vào phòng chat). Độ tuổi trưởng
+          thành mặc định <strong>để mở</strong>.</p>
       </div>
       <div class="panel">
         <div class="preset-row" id="presetRow"></div>
@@ -723,11 +1327,16 @@
             <div class="field">
               <label for="fRoute">Hướng phát triển mong muốn</label>
               <select id="fRoute">
-                <option value="Tình cảm tay 4 tự nhiên — cả 3 anh kế đều có ý và giằng co">Tình cảm tay 4 tự nhiên — cả 3 anh kế đều có ý</option>
-                <option value="Anh kế chủ động áp chế mạnh, mở tuyến 1-1 lẫn tình cảm tay 4">Anh kế chủ động áp chế mạnh, mở 1-1 lẫn tay 4</option>
-                <option value="Ưu tiên Kang Do-hyun (Anh Cả) kèm ghen ngầm từ 2 anh em còn lại">Ưu tiên Kang Do-hyun (Anh Cả) + ghen ngầm</option>
-                <option value="Ưu tiên Kang Tae-oh (Anh Hai) kèm ghen ngầm từ 2 anh em còn lại">Ưu tiên Kang Tae-oh (Anh Hai) + ghen ngầm</option>
-                <option value="Ưu tiên Kang Jae-in (Anh Ba) kèm ghen ngầm từ 2 anh em còn lại">Ưu tiên Kang Jae-in (Anh Ba) + ghen ngầm</option>
+                <option value="Tình cảm tay 4 tự nhiên — cả 3 anh kế đều có ý và giằng co">Tình cảm tay 4 tự nhiên — cả
+                  3 anh kế đều có ý</option>
+                <option value="Anh kế chủ động áp chế mạnh, mở tuyến 1-1 lẫn tình cảm tay 4">Anh kế chủ động áp chế
+                  mạnh, mở 1-1 lẫn tay 4</option>
+                <option value="Ưu tiên Kang Do-hyun (Anh Cả) kèm ghen ngầm từ 2 anh em còn lại">Ưu tiên Kang Do-hyun
+                  (Anh Cả) + ghen ngầm</option>
+                <option value="Ưu tiên Kang Tae-oh (Anh Hai) kèm ghen ngầm từ 2 anh em còn lại">Ưu tiên Kang Tae-oh (Anh
+                  Hai) + ghen ngầm</option>
+                <option value="Ưu tiên Kang Jae-in (Anh Ba) kèm ghen ngầm từ 2 anh em còn lại">Ưu tiên Kang Jae-in (Anh
+                  Ba) + ghen ngầm</option>
               </select>
             </div>
             <div class="field full">
@@ -736,15 +1345,18 @@
             </div>
             <div class="field full">
               <label for="fLook">Ngoại hình, kiểu tóc & mùi hương đặc trưng</label>
-              <textarea id="fLook">Dáng mảnh, tóc đen dài hay buộc hờ bằng kẹp càng cua, mắt sáng nhưng ít biểu lộ cảm xúc, mùi nước hoa quả sung và trà trắng nhẹ</textarea>
+              <textarea
+                id="fLook">Dáng mảnh, tóc đen dài hay buộc hờ bằng kẹp càng cua, mắt sáng nhưng ít biểu lộ cảm xúc, mùi nước hoa quả sung và trà trắng nhẹ</textarea>
             </div>
             <div class="field full">
               <label for="fPers">Tính cách & cách phản ứng khi bị áp chế</label>
-              <textarea id="fPers">Bề ngoài điềm tĩnh, lễ phép và hay giữ khoảng cách an toàn, nhưng khi bị ép sát góc lại bướng bỉnh không chịu thừa nhận mình đang rung động</textarea>
+              <textarea
+                id="fPers">Bề ngoài điềm tĩnh, lễ phép và hay giữ khoảng cách an toàn, nhưng khi bị ép sát góc lại bướng bỉnh không chịu thừa nhận mình đang rung động</textarea>
             </div>
             <div class="field full">
               <label for="fSecret">Bí mật riêng (OOC — 3 anh kế tuyệt đối chưa biết)</label>
-              <textarea id="fSecret">Đã bí mật nộp hồ sơ xin chuyển công tác sang chi nhánh Busan vào cuối mùa thu này để tự thoát khỏi bầu không khí quá ngột ngạt ở Nhà Số 04, chưa nói cho bất kỳ anh nào biết.</textarea>
+              <textarea
+                id="fSecret">Đã bí mật nộp hồ sơ xin chuyển công tác sang chi nhánh Busan vào cuối mùa thu này để tự thoát khỏi bầu không khí quá ngột ngạt ở Nhà Số 04, chưa nói cho bất kỳ anh nào biết.</textarea>
             </div>
           </form>
 
@@ -755,7 +1367,9 @@
               <button class="btn" type="button" id="copyProfileOnly">Chỉ sao chép Hồ Sơ</button>
             </div>
             <p class="note-quote">
-              Bản hồ sơ xuất ra ở dạng <strong>văn bản thường</strong> gọn gàng, dễ chỉnh sửa trước khi dán vào phòng chat — khi nhận được, AI sẽ tự đóng gói thành hồ sơ chuẩn để giữ kín bí mật riêng và trạng thái tuổi để mở xuyên suốt câu chuyện.
+              Bản hồ sơ xuất ra ở dạng <strong>văn bản thường</strong> gọn gàng, dễ chỉnh sửa trước khi dán vào phòng
+              chat — khi nhận được, AI sẽ tự đóng gói thành hồ sơ chuẩn để giữ kín bí mật riêng và trạng thái tuổi để mở
+              xuyên suốt câu chuyện.
             </p>
           </div>
         </div>
@@ -766,7 +1380,8 @@
       <div class="section-head">
         <span class="section-kicker">04 · Lệnh Tương Tác & Hiệu Ứng Chuyển Động</span>
         <h2>Ba Giao Diện Chuyển Động Trong Phòng Chat</h2>
-        <p>Trong khi mọi thông báo biến động đều dùng khung trích dẫn thuần gọn nhẹ để không làm đứt mạch đọc, 3 lệnh tương tác đặc biệt dưới đây sẽ hiển thị giao diện chuyển động mượt mà ngay trong khung chat.</p>
+        <p>Trong khi mọi thông báo biến động đều dùng khung trích dẫn thuần gọn nhẹ để không làm đứt mạch đọc, 3 lệnh
+          tương tác đặc biệt dưới đây sẽ hiển thị giao diện chuyển động mượt mà ngay trong khung chat.</p>
       </div>
 
       <div class="preview-grid">
@@ -777,11 +1392,29 @@
             <p>Xem nhóm chat Nhà Số 04, tin nhắn riêng lén lút từ từng anh kế hoặc cuộc gọi nhỡ lúc về muộn.</p>
           </div>
           <div class="sb-phone">
-            <div class="sb-ph-bar"><span><span class="sb-ph-dot"></span>KakaoTalk · Kang Jae-in</span><span>23:42</span></div>
+            <div class="sb-notch"><i></i></div>
+            <div class="sb-sbar"><span><b>23:42</b> · Seoul</span><span>SKT 5G · 84%</span></div>
+            <div class="sb-homecard">
+              <div class="sb-hc-top"><span>SEONGBUK #04 · SMART LOCK</span><span>Đã khóa</span></div>
+              <div class="sb-hc-main"><span>Cả 3 anh đang ở nhà</span><span class="sb-missed">2 cuộc gọi nhỡ</span>
+              </div>
+            </div>
+            <div class="sb-chat-hd">
+              <div class="sb-av">JI</div>
+              <div>
+                <div style="font-size:11.5px;font-weight:700;line-height:1.2;">KakaoTalk · Kang Jae-in</div>
+                <div style="font-size:9.8px;color:#94A3B8;margin-top:2px;"><span class="sb-ph-dot"></span>Đang hoạt động
+                </div>
+              </div>
+            </div>
             <div class="sb-ph-body">
-              <div class="sb-msg in"><span class="sb-sender">Kang Jae-in</span>Về đến cổng chưa? Đừng bảo anh cả đang đứng đợi dưới phòng khách đấy nhé.</div>
+              <div class="sb-msg in"><span class="sb-sender">Kang Jae-in</span>Về đến cổng chưa? Anh cả ngồi dưới phòng
+                khách từ nãy rồi đấy.<div class="sb-voice"><span
+                    class="sb-bars"><i></i><i></i><i></i><i></i></span><span>Tin nhắn thoại · 0:08</span></div>
+              </div>
               <div class="sb-typing"><span>Kang Jae-in đang nhập</span><i></i><i></i><i></i></div>
             </div>
+            <div class="sb-homebar"></div>
           </div>
         </article>
 
@@ -808,8 +1441,12 @@
             <p>Soi nhịp sóng căng thẳng hiện tại của cả 3 anh kế và mức độ rạn nứt của Quy Ước Im Lặng.</p>
           </div>
           <div class="sb-pulse">
-            <div class="sb-p-top"><span class="sb-p-tag"><span class="sb-p-heart"></span>Áp Lực Quy Ước</span><span style="color:#D4B483;font-family:'JetBrains Mono',monospace;">Chặng 2/5</span></div>
-            <svg class="sb-ecg" viewBox="0 0 300 34"><path d="M0,18 L60,18 L74,18 L82,6 L92,30 L102,10 L110,18 L185,18 L196,8 L206,28 L215,12 L224,18 L300,18"/></svg>
+            <div class="sb-p-top"><span class="sb-p-tag"><span class="sb-p-heart"></span>Áp Lực Quy Ước</span><span
+                style="color:#D4B483;font-family:'JetBrains Mono',monospace;">Chặng 2/5</span></div>
+            <svg class="sb-ecg" viewBox="0 0 300 34">
+              <path
+                d="M0,18 L60,18 L74,18 L82,6 L92,30 L102,10 L110,18 L185,18 L196,8 L206,28 L215,12 L224,18 L300,18" />
+            </svg>
             <div class="sb-p-grid">
               <div class="sb-p-item"><strong>Do-hyun</strong><span>Kiềm chế căng</span></div>
               <div class="sb-p-item"><strong>Tae-oh</strong><span>Đọc vị sâu</span></div>
@@ -828,13 +1465,44 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><code>/nsfw đậm</code> · <code>vừa</code> · <code>nhẹ</code> · <code>tắt</code></td><td>Chỉnh mức độ Thân Mật tức thì (mặc định bật <strong>đậm</strong> — trực diện, đồng thuận 18+, từng nhịp A–Z không cắt cảnh; hỗ trợ cả <code>intense/medium/light/off</code>).</td></tr>
-            <tr><td><code>/pov [Tên_Anh]</code> · <code>/pov [Tên_Bạn]</code> · <code>/pov off</code></td><td>Khóa góc nhìn ngôi 3 vào đúng một người anh kế, ẩn nội tâm mọi nhân vật, hoặc trả về mặc định.</td></tr>
-            <tr><td><code>/phone</code> · <code>/camera</code> · <code>/nhiptim</code></td><td>Gọi 3 giao diện chuyển động tương ứng: KakaoTalk đêm khuya, Nhật ký cửa khóa vân tay, Sóng áp lực Quy Ước.</td></tr>
-            <tr><td><code>/mood [sắc-thái]</code></td><td>Đổi nhịp không khí: <code>êm-ấm</code> · <code>căng-ngầm</code> · <code>áp-chế</code> · <code>tam-giác</code> · <code>vỡ-quy-ước</code>.</td></tr>
-            <tr><td><code>/length 1|2|3</code></td><td>Chỉnh độ dài mỗi lượt: 1 (gọn sắc) · 2 (tiêu chuẩn) · 3 (dài cho cảnh tam giác / cao trào).</td></tr>
-            <tr><td><code>/tua [thời gian/nơi]</code> · <code>/noi</code> · <code>/tomtat</code></td><td>Tua nhanh sang khung cảnh mới, nối tiếp nguyên văn khi bị ngắt chữ, hoặc xuất tóm tắt mạch truyện bằng khung trích dẫn thuần.</td></tr>
-            <tr><td><code>(OOC: ghi chú)</code></td><td>Trao đổi riêng ngoài mạch truyện mà không làm nhân vật trong nhà nghe thấy.</td></tr>
+            <tr>
+              <td><code>/nsfw đậm</code> · <code>vừa</code> · <code>nhẹ</code> · <code>tắt</code></td>
+              <td>Chỉnh mức độ Thân Mật tức thì (mặc định bật <strong>đậm</strong> — trực diện, đồng thuận 18+, từng
+                nhịp A–Z không cắt cảnh; hỗ trợ cả <code>intense/medium/light/off</code>).</td>
+            </tr>
+            <tr>
+              <td><code>/pov [Tên_Anh]</code> · <code>/pov [Tên_Bạn]</code> · <code>/pov off</code></td>
+              <td>Khóa góc nhìn ngôi 3 vào đúng một người anh kế, ẩn nội tâm mọi nhân vật, hoặc trả về mặc định.</td>
+            </tr>
+            <tr>
+              <td><code>/phone</code> · <code>/chat [tên/nhóm]</code></td>
+              <td>Mở <strong>Điện Thoại Đêm Seoul</strong> (Smart Lock, cuộc gọi nhỡ) hoặc nhắn tin KakaoTalk trực tiếp
+                với từng anh / nhóm 4 người (<code>/chat off</code> để thoát).</td>
+            </tr>
+            <tr>
+              <td><code>/camera</code> · <code>/nhiptim</code></td>
+              <td>Xem <strong>Nhật ký cửa khóa vân tay &amp; hành lang</strong> hoặc <strong>Sóng ECG đo áp lực Quy Ước
+                  Im Lặng</strong>.</td>
+            </tr>
+            <tr>
+              <td><code>/mood [sắc-thái]</code></td>
+              <td>Đổi nhịp không khí: <code>êm-ấm</code> · <code>căng-ngầm</code> · <code>áp-chế</code> ·
+                <code>tam-giác</code> · <code>vỡ-quy-ước</code>.
+              </td>
+            </tr>
+            <tr>
+              <td><code>/length 1|2|3</code></td>
+              <td>Chỉnh độ dài mỗi lượt: 1 (gọn sắc) · 2 (tiêu chuẩn) · 3 (dài cho cảnh tam giác / cao trào).</td>
+            </tr>
+            <tr>
+              <td><code>/tua [thời gian/nơi]</code> · <code>/noi</code> · <code>/tomtat</code></td>
+              <td>Tua nhanh sang khung cảnh mới, nối tiếp nguyên văn khi bị ngắt chữ, hoặc xuất tóm tắt mạch truyện bằng
+                khung trích dẫn thuần.</td>
+            </tr>
+            <tr>
+              <td><code>(OOC: ghi chú)</code></td>
+              <td>Trao đổi riêng ngoài mạch truyện mà không làm nhân vật trong nhà nghe thấy.</td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -853,7 +1521,8 @@
       <div class="section-head">
         <span class="section-kicker">06 · Giữ Trọn Ký Ức Khi Sang Phòng Chat Mới</span>
         <h2>Bộ Lệnh Chuyển Sinh 2 Phần</h2>
-        <p>Khi cuộc trò chuyện đã dài, dùng Phần 1 để tổng kết trọn vẹn 8 mục hồ sơ (tiến trình Quy Ước Im Lặng, lịch sử với cả 3 anh và tường lửa bí mật), sau đó dán vào Phần 2 ở phòng chat mới.</p>
+        <p>Khi cuộc trò chuyện đã dài, dùng Phần 1 để tổng kết trọn vẹn 8 mục hồ sơ (tiến trình Quy Ước Im Lặng, lịch sử
+          với cả 3 anh và tường lửa bí mật), sau đó dán vào Phần 2 ở phòng chat mới.</p>
       </div>
       <div class="space-tabs">
         <button class="tab-btn active" type="button" data-cs="part1">Phần 1 · Dán cuối phòng cũ</button>
@@ -1314,4 +1983,5 @@ Dưới đây là toàn bộ HỒ SƠ CHUYỂN SINH 8 mục từ phòng chat tr�
     });
   </script>
 </body>
+
 </html>
